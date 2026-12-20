@@ -6,7 +6,7 @@
 
 **Toddler's One-Line Negotiation**
 
-One line, judged two at a time:
+One line:
 
 > I can't sleep now, Mama, my eyes already did all their blinking and they're not tired anymore.
 
